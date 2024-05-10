@@ -1,7 +1,7 @@
 # MyHealth&Life App User Guide
 ## Step-by-Step Guide
 ## Step 1: Download the Repository
-Go to the [GitHub repository](https://github.com/your-repository-link) for the MyHealth&Life app.
+Go to the [GitHub repository](https://github.com/Jamween/myHealth-Life) for the MyHealth&Life app.
 Click on the "Code" button and select "Download ZIP" to download the repository to your computer.
 ## Step 2: Run the App
 Extract the downloaded ZIP file to your desired location on your computer.
